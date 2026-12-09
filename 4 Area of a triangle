@@ -1,0 +1,4 @@
+base =20
+height =30
+area=0.5*base*height
+print("Area of triange",area)
