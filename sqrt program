@@ -1,0 +1,4 @@
+import math 
+number =30
+result =math.sqrt(number)
+print("sqrt=",result)
