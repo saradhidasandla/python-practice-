@@ -1,0 +1,6 @@
+a=300
+b=400
+if a > b:
+    print("A is largest")
+else:
+    print("B is largest")
